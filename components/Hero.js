@@ -12,7 +12,7 @@ export default function Hero() {
 
       <div className="relative z-10 px-4 max-w-4xl mx-auto">
         <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 shadow-lg">
-          Descubre la Magia del <span className="text-green-400">Río taviazo</span>
+          Descubre la Magia del <span className="text-green-400">Río Tabiazo</span>
         </h1>
         <p className="text-xl text-gray-200 mb-8">
           Naturaleza, gastronomía local y descanso en un solo lugar. 
